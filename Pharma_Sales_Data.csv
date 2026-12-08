@@ -1,0 +1,101 @@
+Order_ID,Date,Territory,MR_Name,Product,Category,Units_Sold,Unit_Price,Sales_Amount
+ORD1029,2026-01-01,Mumbai,Neha Shah,Diabex M,Diabetes,252,85,21420
+ORD1097,2026-01-01,Pune,Anita More,Gastrocalm,Gastro,300,75,22500
+ORD1040,2026-01-02,Kolkata,Rahul Das,Vitaboost,Vitamins,132,45,5940
+ORD1064,2026-01-03,Mumbai,Neha Shah,Painoff Plus,Pain Relief,57,60,3420
+ORD1068,2026-01-03,Pune,Anita More,Vitaboost,Vitamins,290,45,13050
+ORD1084,2026-01-07,Mumbai,Neha Shah,Diabex M,Diabetes,134,85,11390
+ORD1003,2026-01-09,Pune,Sagar Joshi,Vitaboost,Vitamins,236,45,10620
+ORD1041,2026-01-09,Kolkata,Rahul Das,Diabex M,Diabetes,54,85,4590
+ORD1077,2026-01-11,Delhi,Amit Verma,Painoff Plus,Pain Relief,206,60,12360
+ORD1050,2026-01-13,Delhi,Amit Verma,Gastrocalm,Gastro,70,75,5250
+ORD1018,2026-01-15,Pune,Sagar Joshi,Respiclear,Respiratory,186,95,17670
+ORD1056,2026-01-16,Delhi,Amit Verma,Vitaboost,Vitamins,297,45,13365
+ORD1012,2026-01-18,Pune,Anita More,Vitaboost,Vitamins,118,45,5310
+ORD1066,2026-01-18,Pune,Anita More,Diabex M,Diabetes,198,85,16830
+ORD1085,2026-01-18,Delhi,Pooja Singh,Painoff Plus,Pain Relief,162,60,9720
+ORD1058,2026-01-21,Pune,Sagar Joshi,Cardiozen 10,Cardiac,280,120,33600
+ORD1034,2026-01-22,Kolkata,Rahul Das,Vitaboost,Vitamins,60,45,2700
+ORD1024,2026-01-24,Delhi,Amit Verma,Vitaboost,Vitamins,272,45,12240
+ORD1072,2026-01-24,Mumbai,Neha Shah,Painoff Plus,Pain Relief,46,60,2760
+ORD1008,2026-01-27,Mumbai,Rohan Patil,Diabex M,Diabetes,192,85,16320
+ORD1047,2026-01-28,Kolkata,Rahul Das,Gastrocalm,Gastro,193,75,14475
+ORD1028,2026-01-29,Kolkata,Sneha Roy,Respiclear,Respiratory,194,95,18430
+ORD1035,2026-02-02,Chennai,Karthik Raj,Vitaboost,Vitamins,84,45,3780
+ORD1063,2026-02-03,Mumbai,Rohan Patil,Painoff Plus,Pain Relief,222,60,13320
+ORD1069,2026-02-04,Pune,Anita More,Respiclear,Respiratory,73,95,6935
+ORD1021,2026-02-06,Chennai,Divya Nair,Respiclear,Respiratory,254,95,24130
+ORD1031,2026-02-11,Mumbai,Rohan Patil,Diabex M,Diabetes,211,85,17935
+ORD1051,2026-02-12,Pune,Sagar Joshi,Cardiozen 10,Cardiac,141,120,16920
+ORD1095,2026-02-19,Chennai,Divya Nair,Vitaboost,Vitamins,85,45,3825
+ORD1071,2026-02-22,Mumbai,Rohan Patil,Respiclear,Respiratory,195,95,18525
+ORD1015,2026-02-23,Mumbai,Rohan Patil,Painoff Plus,Pain Relief,201,60,12060
+ORD1020,2026-02-24,Kolkata,Rahul Das,Vitaboost,Vitamins,181,45,8145
+ORD1065,2026-02-24,Chennai,Karthik Raj,Cardiozen 10,Cardiac,295,120,35400
+ORD1013,2026-03-01,Kolkata,Rahul Das,Painoff Plus,Pain Relief,60,60,3600
+ORD1033,2026-03-03,Kolkata,Rahul Das,Painoff Plus,Pain Relief,177,60,10620
+ORD1001,2026-03-04,Kolkata,Rahul Das,Respiclear,Respiratory,160,95,15200
+ORD1090,2026-03-07,Pune,Sagar Joshi,Gastrocalm,Gastro,117,75,8775
+ORD1087,2026-03-08,Pune,Anita More,Cardiozen 10,Cardiac,79,120,9480
+ORD1022,2026-03-09,Mumbai,Rohan Patil,Diabex M,Diabetes,295,85,25075
+ORD1019,2026-03-10,Delhi,Amit Verma,Painoff Plus,Pain Relief,225,60,13500
+ORD1017,2026-03-11,Delhi,Amit Verma,Gastrocalm,Gastro,214,75,16050
+ORD1070,2026-03-11,Mumbai,Rohan Patil,Cardiozen 10,Cardiac,99,120,11880
+ORD1042,2026-03-13,Mumbai,Rohan Patil,Vitaboost,Vitamins,141,45,6345
+ORD1055,2026-03-17,Pune,Anita More,Diabex M,Diabetes,117,85,9945
+ORD1093,2026-03-18,Mumbai,Neha Shah,Respiclear,Respiratory,83,95,7885
+ORD1037,2026-03-21,Chennai,Karthik Raj,Vitaboost,Vitamins,122,45,5490
+ORD1094,2026-03-25,Pune,Anita More,Respiclear,Respiratory,229,95,21755
+ORD1073,2026-03-27,Chennai,Divya Nair,Cardiozen 10,Cardiac,21,120,2520
+ORD1039,2026-03-28,Kolkata,Rahul Das,Diabex M,Diabetes,52,85,4420
+ORD1007,2026-03-29,Mumbai,Rohan Patil,Diabex M,Diabetes,236,85,20060
+ORD1009,2026-03-30,Kolkata,Sneha Roy,Cardiozen 10,Cardiac,203,120,24360
+ORD1045,2026-04-01,Delhi,Amit Verma,Cardiozen 10,Cardiac,240,120,28800
+ORD1023,2026-04-03,Pune,Anita More,Vitaboost,Vitamins,224,45,10080
+ORD1082,2026-04-08,Delhi,Pooja Singh,Diabex M,Diabetes,75,85,6375
+ORD1053,2026-04-10,Kolkata,Rahul Das,Gastrocalm,Gastro,21,75,1575
+ORD1052,2026-04-13,Chennai,Divya Nair,Gastrocalm,Gastro,129,75,9675
+ORD1086,2026-04-13,Mumbai,Neha Shah,Respiclear,Respiratory,280,95,26600
+ORD1044,2026-04-15,Pune,Anita More,Diabex M,Diabetes,262,85,22270
+ORD1080,2026-04-16,Delhi,Amit Verma,Diabex M,Diabetes,110,85,9350
+ORD1081,2026-04-16,Kolkata,Rahul Das,Respiclear,Respiratory,190,95,18050
+ORD1061,2026-04-18,Pune,Sagar Joshi,Vitaboost,Vitamins,61,45,2745
+ORD1076,2026-04-21,Delhi,Amit Verma,Painoff Plus,Pain Relief,95,60,5700
+ORD1089,2026-04-22,Chennai,Divya Nair,Respiclear,Respiratory,180,95,17100
+ORD1067,2026-04-23,Delhi,Pooja Singh,Painoff Plus,Pain Relief,100,60,6000
+ORD1099,2026-04-24,Pune,Anita More,Gastrocalm,Gastro,246,75,18450
+ORD1048,2026-04-25,Delhi,Amit Verma,Diabex M,Diabetes,294,85,24990
+ORD1038,2026-04-26,Chennai,Divya Nair,Gastrocalm,Gastro,284,75,21300
+ORD1083,2026-04-28,Kolkata,Sneha Roy,Diabex M,Diabetes,122,85,10370
+ORD1049,2026-04-29,Delhi,Pooja Singh,Diabex M,Diabetes,162,85,13770
+ORD1032,2026-05-06,Pune,Sagar Joshi,Vitaboost,Vitamins,185,45,8325
+ORD1057,2026-05-09,Mumbai,Rohan Patil,Cardiozen 10,Cardiac,264,120,31680
+ORD1004,2026-05-10,Kolkata,Rahul Das,Diabex M,Diabetes,139,85,11815
+ORD1016,2026-05-17,Mumbai,Rohan Patil,Vitaboost,Vitamins,107,45,4815
+ORD1010,2026-05-18,Pune,Anita More,Cardiozen 10,Cardiac,255,120,30600
+ORD1091,2026-05-18,Kolkata,Sneha Roy,Cardiozen 10,Cardiac,286,120,34320
+ORD1074,2026-05-22,Delhi,Pooja Singh,Diabex M,Diabetes,246,85,20910
+ORD1043,2026-05-27,Chennai,Karthik Raj,Vitaboost,Vitamins,87,45,3915
+ORD1060,2026-05-29,Delhi,Pooja Singh,Cardiozen 10,Cardiac,146,120,17520
+ORD1098,2026-05-29,Mumbai,Neha Shah,Diabex M,Diabetes,240,85,20400
+ORD1006,2026-05-31,Pune,Anita More,Diabex M,Diabetes,249,85,21165
+ORD1026,2026-06-02,Chennai,Karthik Raj,Gastrocalm,Gastro,215,75,16125
+ORD1088,2026-06-02,Delhi,Pooja Singh,Cardiozen 10,Cardiac,75,120,9000
+ORD1036,2026-06-05,Chennai,Karthik Raj,Painoff Plus,Pain Relief,290,60,17400
+ORD1096,2026-06-07,Chennai,Divya Nair,Respiclear,Respiratory,109,95,10355
+ORD1079,2026-06-08,Kolkata,Sneha Roy,Vitaboost,Vitamins,228,45,10260
+ORD1011,2026-06-10,Kolkata,Sneha Roy,Cardiozen 10,Cardiac,170,120,20400
+ORD1030,2026-06-10,Mumbai,Rohan Patil,Vitaboost,Vitamins,74,45,3330
+ORD1014,2026-06-12,Kolkata,Sneha Roy,Painoff Plus,Pain Relief,252,60,15120
+ORD1005,2026-06-16,Pune,Sagar Joshi,Vitaboost,Vitamins,121,45,5445
+ORD1100,2026-06-18,Delhi,Pooja Singh,Respiclear,Respiratory,106,95,10070
+ORD1078,2026-06-20,Mumbai,Rohan Patil,Respiclear,Respiratory,147,95,13965
+ORD1092,2026-06-20,Delhi,Pooja Singh,Gastrocalm,Gastro,55,75,4125
+ORD1062,2026-06-21,Pune,Anita More,Painoff Plus,Pain Relief,124,60,7440
+ORD1046,2026-06-22,Chennai,Divya Nair,Gastrocalm,Gastro,47,75,3525
+ORD1059,2026-06-22,Delhi,Amit Verma,Vitaboost,Vitamins,54,45,2430
+ORD1002,2026-06-23,Delhi,Amit Verma,Respiclear,Respiratory,72,95,6840
+ORD1025,2026-06-24,Kolkata,Rahul Das,Diabex M,Diabetes,101,85,8585
+ORD1027,2026-06-24,Chennai,Divya Nair,Vitaboost,Vitamins,25,45,1125
+ORD1075,2026-06-26,Chennai,Karthik Raj,Cardiozen 10,Cardiac,58,120,6960
+ORD1054,2026-06-28,Mumbai,Neha Shah,Painoff Plus,Pain Relief,236,60,14160
