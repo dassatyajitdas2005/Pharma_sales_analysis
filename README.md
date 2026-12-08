@@ -8,6 +8,8 @@ An interactive Power BI dashboard designed to analyze pharmaceutical sales perfo
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ---
+## Dashboard Preview
+![Pharma Sales Performance Dashboard](https://github.com/user-attachments/assets/37728a87-9bf1-46a6-aac7-01af72fb2cfc)
 
 ## Project Overview
 
@@ -28,11 +30,6 @@ The dashboard helps users understand sales distribution, identify high-performin
 - Track monthly sales trends and fluctuations.
 - Evaluate Medical Representative performance.
 - Present business data through interactive visualizations.
-
-## Dashboard Preview
-
-![Pharma Sales Performance Dashboard](<img width="1512" height="838" alt="pharma-sales-dashboard1" src="https://github.com/user-attachments/assets/37728a87-9bf1-46a6-aac7-01af72fb2cfc" />
-)
 
 ## Key Performance Indicators (KPIs)
 
