@@ -31,7 +31,8 @@ The dashboard helps users understand sales distribution, identify high-performin
 
 ## Dashboard Preview
 
-![Pharma Sales Performance Dashboard](Screenshots/pharma-sales-dashboard.png)
+![Pharma Sales Performance Dashboard](<img width="1512" height="838" alt="pharma-sales-dashboard1" src="https://github.com/user-attachments/assets/37728a87-9bf1-46a6-aac7-01af72fb2cfc" />
+)
 
 ## Key Performance Indicators (KPIs)
 
